@@ -67,7 +67,7 @@
   
   body {
     @apply font-sans text-text antialiased;
-    background-image: url('/public/fonts/fondo\ general.jpg');
+    background-image: url('/public/fonts/fondo general.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
