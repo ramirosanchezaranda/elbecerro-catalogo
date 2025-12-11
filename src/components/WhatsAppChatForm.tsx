@@ -9,14 +9,12 @@ interface WhatsAppChatFormProps {
   phoneNumber: string;
 }
 
-type Step = 'name' | 'phone' | 'email' | 'message';
+type Step = 'name' | 'message';
 
 export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatFormProps) {
   const [currentStep, setCurrentStep] = useState<Step>('name');
   const [formData, setFormData] = useState({
     name: '',
-    phone: '',
-    email: '',
     message: '',
   });
   const [chatHistory, setChatHistory] = useState<Array<{ type: 'bot' | 'user'; text: string }>>([
@@ -27,8 +25,6 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
 
   const questions = {
     name: '¿Cuál es tu nombre?',
-    phone: '¿Cuál es tu número de teléfono?',
-    email: '¿Cuál es tu email?',
     message: '¿En qué podemos ayudarte hoy?',
   };
 
@@ -42,7 +38,7 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
     setChatHistory(prev => [...prev, { type: 'user', text: currentValue }]);
 
     // Determinar siguiente paso
-    const steps: Step[] = ['name', 'phone', 'email', 'message'];
+    const steps: Step[] = ['name', 'message'];
     const currentIndex = steps.indexOf(currentStep);
     
     if (currentIndex < steps.length - 1) {
@@ -56,14 +52,14 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
       }, 500);
     } else {
       // Formulario completado, redirigir a WhatsApp
-      const message = `¡Hola! Soy ${formData.name}.\n\n📞 Teléfono: ${formData.phone}\n📧 Email: ${formData.email}\n\n💬 Consulta:\n${formData.message}`;
+      const message = `Hola! Soy ${formData.name}\n- Consulta: ${formData.message}`;
       const cleanPhone = phoneNumber.replace(/\D/g, '');
       const whatsappUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
       window.open(whatsappUrl, '_blank');
       onClose();
       
       // Reset form
-      setFormData({ name: '', phone: '', email: '', message: '' });
+      setFormData({ name: '', message: '' });
       setCurrentStep('name');
       setChatHistory([
         { type: 'bot', text: '¡Hola! 👋 Bienvenido a El Becerro Premium. Me gustaría conocerte mejor para ayudarte. ¿Cuál es tu nombre?' }
@@ -78,8 +74,6 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
   const getPlaceholder = () => {
     switch (currentStep) {
       case 'name': return 'Tu nombre completo...';
-      case 'phone': return '+54 9 11 3291-7480';
-      case 'email': return 'tucorreo@ejemplo.com';
       case 'message': return 'Escribe tu consulta aquí...';
     }
   };
@@ -134,7 +128,7 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
           <form onSubmit={handleSubmit} className="p-5 bg-neutral-900 border-t border-white/10">
             <div className="flex gap-3">
               <Input
-                type={currentStep === 'email' ? 'email' : currentStep === 'phone' ? 'tel' : 'text'}
+                type="text"
                 value={formData[currentStep]}
                 onChange={(e) => handleInputChange(e.target.value)}
                 placeholder={getPlaceholder()}

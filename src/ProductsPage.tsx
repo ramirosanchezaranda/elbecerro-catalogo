@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import {
   NavBar,
   Button,
@@ -9,12 +8,10 @@ import {
   Select,
   ProductDetailModal,
   WhatsAppButton,
+  FloatingCartButton,
 } from './components';
 import type { SelectOption } from './components';
 import {
-  HomeIcon,
-  CartIcon,
-  HeartIcon,
   SearchIcon,
   FilterIcon,
 } from './icons';
@@ -250,7 +247,7 @@ function ProductsPage() {
   const cart = useCart();
 
   const navItems = [
-    { label: 'Inicio', href: '/', icon: <HomeIcon size={18} /> },
+    { label: 'Inicio', href: '/' },
     { label: 'Productos', href: '/productos' },
     { label: 'Nosotros', href: '/#about' },
   ];
@@ -296,21 +293,6 @@ function ProductsPage() {
           </div>
         }
         items={navItems}
-        actions={
-          <Link to="/carrito">
-            <Button
-              variant="ghost"
-              size="sm"
-            >
-              <CartIcon size={18} />
-              {cart.cart.itemCount > 0 && (
-                <span className="ml-1 text-xs font-bold">
-                  ({cart.cart.itemCount})
-                </span>
-              )}
-            </Button>
-          </Link>
-        }
       />
 
       {/* Header */}
@@ -424,19 +406,10 @@ function ProductsPage() {
                     />
                   </div>
                   <div className="p-5 space-y-3">
-                    <div className="flex items-start justify-between gap-2">
-                      <h3 className="text-lg font-semibold text-text line-clamp-2 flex-1">
+                    <div className="mb-3">
+                      <h3 className="text-xl font-semibold text-white">
                         {product.name}
                       </h3>
-                      <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                        }}
-                      >
-                        <HeartIcon size={18} />
-                      </Button>
                     </div>
 
                     <p className="text-sm text-text-secondary line-clamp-2">
@@ -504,9 +477,10 @@ function ProductsPage() {
       </footer>
 
       {/* Floating Components */}
+      <FloatingCartButton cart={cart} />
       <WhatsAppButton 
         cart={cart} 
-        phoneNumber="+5491132917480"
+        phoneNumber="+54 9 11 3291-7480"
         mode="contact"
       />
 

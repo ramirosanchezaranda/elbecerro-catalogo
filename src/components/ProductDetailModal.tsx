@@ -9,9 +9,10 @@ interface ProductDetailModalProps {
   isOpen: boolean;
   onClose: () => void;
   cart: UseCartReturn;
+  onProductAdded?: () => void;
 }
 
-export function ProductDetailModal({ product, isOpen, onClose, cart }: ProductDetailModalProps) {
+export function ProductDetailModal({ product, isOpen, onClose, cart, onProductAdded }: ProductDetailModalProps) {
   const [quantity, setQuantity] = useState(1);
   const [showSuccess, setShowSuccess] = useState(false);
 
@@ -20,6 +21,7 @@ export function ProductDetailModal({ product, isOpen, onClose, cart }: ProductDe
   const handleAddToCart = () => {
     cart.addToCart(product, quantity);
     setShowSuccess(true);
+    onProductAdded?.();
     
     setTimeout(() => {
       setShowSuccess(false);

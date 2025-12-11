@@ -15,3 +15,5 @@ export { ProductDetailModal } from './ProductDetailModal';
 export { PageTransition } from './PageTransition';
 export { WhatsAppChatForm } from './WhatsAppChatForm';
 export { SmoothScroll } from './SmoothScroll';
+export { Tooltip } from './Tooltip';
+export { FloatingCartButton } from './FloatingCartButton';

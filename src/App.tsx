@@ -8,11 +8,11 @@ import {
   Input, 
   WhatsAppButton,
   ProductDetailModal,
-  WhatsAppChatForm
+  WhatsAppChatForm,
+  Tooltip,
+  FloatingCartButton
 } from './components';
 import {
-  HomeIcon,
-  CartIcon,
   ArrowRightIcon,
 } from './icons';
 import { useCart } from './hooks/useCart';
@@ -22,9 +22,10 @@ function App() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [showContactForm, setShowContactForm] = useState(false);
   const cart = useCart();
+  const [hasAddedProduct, setHasAddedProduct] = useState(false);
 
   const navItems = [
-    { label: 'Inicio', href: '/', icon: <HomeIcon size={18} /> },
+    { label: 'Inicio', href: '/' },
     { label: 'Productos', href: '/productos' },
     { label: 'Nosotros', href: '#nosotros' },
   ];
@@ -260,21 +261,6 @@ function App() {
           </div>
         }
         items={navItems}
-        actions={
-          <Link to="/carrito">
-            <Button 
-              variant="ghost" 
-              size="sm"
-            >
-              <CartIcon size={18} />
-              {cart.cart.itemCount > 0 && (
-                <span className="ml-1 text-xs font-bold">
-                  ({cart.cart.itemCount})
-                </span>
-              )}
-            </Button>
-          </Link>
-        }
       />
 
       {/* Hero Section */}
@@ -380,7 +366,7 @@ function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {products.map((product, index) => (
               <Card 
-                key={product.id} 
+                key={product.id}
                 variant="elevated" 
                 padding="none" 
                 hover
@@ -573,7 +559,7 @@ function App() {
       <WhatsAppChatForm
         isOpen={showContactForm}
         onClose={() => setShowContactForm(false)}
-        phoneNumber="+5491132917480"
+        phoneNumber="+54 9 11 3291-7480"
       />
       
       <ProductDetailModal
@@ -581,13 +567,29 @@ function App() {
         isOpen={selectedProduct !== null}
         onClose={() => setSelectedProduct(null)}
         cart={cart}
+        onProductAdded={() => setHasAddedProduct(true)}
       />
+
+      {/* Tooltip después de agregar producto */}
+      {hasAddedProduct && cart.cart.itemCount > 0 && (
+        <Tooltip
+          isOpen={true}
+          onClose={() => setHasAddedProduct(false)}
+          targetElement={document.querySelector('[aria-label="Ver carrito"]') as HTMLElement}
+          message="¡Producto agregado! Hacé click en el carrito dorado para ver tu pedido."
+          step={1}
+          totalSteps={1}
+          onNext={() => setHasAddedProduct(false)}
+          position="right"
+        />
+      )}
     </div>
     
-    {/* Floating Button - Outside relative container */}
+    {/* Floating Buttons - Outside relative container */}
+    <FloatingCartButton cart={cart} />
     <WhatsAppButton 
       cart={cart} 
-      phoneNumber="+5491112345678"
+      phoneNumber="+54 9 11 3291-7480"
       mode="contact"
     />
     </>
