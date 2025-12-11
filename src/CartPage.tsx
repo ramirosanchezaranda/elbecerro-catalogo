@@ -278,6 +278,7 @@ function CartPage() {
                         value={formData.nombre}
                         onChange={(e) => handleInputChange('nombre', e.target.value)}
                         className="bg-black/50"
+                        fullWidth
                       />
                       {formErrors.nombre && (
                         <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.nombre}</p>
@@ -291,6 +292,7 @@ function CartPage() {
                         value={formData.direccion}
                         onChange={(e) => handleInputChange('direccion', e.target.value)}
                         className="bg-black/50"
+                        fullWidth
                       />
                       {formErrors.direccion && (
                         <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.direccion}</p>
@@ -305,6 +307,7 @@ function CartPage() {
                           value={formData.localidad}
                           onChange={(e) => handleInputChange('localidad', e.target.value)}
                           className="bg-black/50"
+                          fullWidth
                         />
                         {formErrors.localidad && (
                           <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.localidad}</p>
@@ -317,6 +320,7 @@ function CartPage() {
                           value={formData.barrio}
                           onChange={(e) => handleInputChange('barrio', e.target.value)}
                           className="bg-black/50"
+                          fullWidth
                         />
                         {formErrors.barrio && (
                           <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.barrio}</p>
@@ -331,6 +335,7 @@ function CartPage() {
                         value={formData.celular}
                         onChange={(e) => handleInputChange('celular', e.target.value)}
                         className="bg-black/50"
+                        fullWidth
                       />
                       {formErrors.celular && (
                         <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.celular}</p>
@@ -345,6 +350,7 @@ function CartPage() {
                         value={formData.email}
                         onChange={(e) => handleInputChange('email', e.target.value)}
                         className="bg-black/50"
+                        fullWidth
                       />
                       {formErrors.email && (
                         <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.email}</p>

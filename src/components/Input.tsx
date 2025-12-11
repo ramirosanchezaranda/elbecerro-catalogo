@@ -35,6 +35,8 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
       lg: 'px-5 py-4 text-lg',
     };
     
+    const widthStyles = fullWidth ? 'w-full' : '';
+    
     const inputBaseStyles = 'bg-surface-elevated border rounded-lg font-sans text-text placeholder:text-text-tertiary transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-transparent';
     
     const inputStateStyles = hasError
@@ -60,7 +62,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
           
           <input
             ref={ref}
-            className={`${inputBaseStyles} ${sizeStyles[size]} ${inputStateStyles} ${iconPaddingStyles} ${className}`}
+            className={`${inputBaseStyles} ${widthStyles} ${sizeStyles[size]} ${inputStateStyles} ${iconPaddingStyles} ${className}`}
             {...props}
           />
           
