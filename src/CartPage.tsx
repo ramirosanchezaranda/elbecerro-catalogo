@@ -384,8 +384,6 @@ function CartPage() {
                         <option value="Efectivo" style={{ backgroundColor: '#1a1a1a' }}>Efectivo</option>
                         <option value="Transferencia" style={{ backgroundColor: '#1a1a1a' }}>Transferencia Bancaria</option>
                         <option value="Mercado Pago" style={{ backgroundColor: '#1a1a1a' }}>Mercado Pago</option>
-                        <option value="Tarjeta de Débito" style={{ backgroundColor: '#1a1a1a' }}>Tarjeta de Débito</option>
-                        <option value="Tarjeta de Crédito" style={{ backgroundColor: '#1a1a1a' }}>Tarjeta de Crédito</option>
                       </select>
                       {formErrors.metodoPago && (
                         <p className="text-red-400 text-xs md:text-sm mt-1">{formErrors.metodoPago}</p>

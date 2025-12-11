@@ -9,7 +9,6 @@ import {
   WhatsAppButton,
   ProductDetailModal,
   WhatsAppChatForm,
-  Tooltip,
   FloatingCartButton
 } from './components';
 import {
@@ -23,7 +22,6 @@ function App() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [showContactForm, setShowContactForm] = useState(false);
   const cart = useCart();
-  const [hasAddedProduct, setHasAddedProduct] = useState(false);
 
   useSEO({
     title: 'El Becerro Premium - Carnicería en Ciudad Evita | Cortes Premium La Matanza',
@@ -575,22 +573,8 @@ function App() {
         isOpen={selectedProduct !== null}
         onClose={() => setSelectedProduct(null)}
         cart={cart}
-        onProductAdded={() => setHasAddedProduct(true)}
       />
 
-      {/* Tooltip después de agregar producto */}
-      {hasAddedProduct && cart.cart.itemCount > 0 && (
-        <Tooltip
-          isOpen={true}
-          onClose={() => setHasAddedProduct(false)}
-          targetElement={document.querySelector('[aria-label="Ver carrito"]') as HTMLElement}
-          message="¡Producto agregado! Hacé click en el carrito dorado para ver tu pedido."
-          step={1}
-          totalSteps={1}
-          onNext={() => setHasAddedProduct(false)}
-          position="right"
-        />
-      )}
     </div>
     
     {/* Floating Buttons - Outside relative container */}
