@@ -17,7 +17,6 @@ import {
   CartIcon,
   HeartIcon,
   SearchIcon,
-  UserIcon,
   FilterIcon,
 } from './icons';
 import { useCart } from './hooks/useCart';
