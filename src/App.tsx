@@ -335,17 +335,14 @@ function App() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             {[
               {
-                icon: '🥩',
                 title: 'Cortes Premium',
                 description: 'Selección exclusiva de los mejores cortes, madurados con precisión para máxima suavidad y sabor'
               },
               {
-                icon: '❄️',
                 title: 'Frescura Garantizada',
                 description: 'Productos frescos diarios con cadena de frío controlada y estándares de calidad certificados'
               },
               {
-                icon: '👨‍🍳',
                 title: 'Asesoría Experta',
                 description: 'Carniceros profesionales que te guiarán en la selección perfecta para cada preparación'
               }
@@ -358,8 +355,8 @@ function App() {
                 className="animate-scale-in"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="text-center space-y-6">
-                  <div className="text-7xl">{feature.icon}</div>
+                <div className="space-y-6">
+                  <div className="w-16 h-1 bg-gradient-to-r from-primary to-accent"></div>
                   <h3 className="text-2xl font-bold text-text">{feature.title}</h3>
                   <p className="text-lg text-text-secondary leading-relaxed">{feature.description}</p>
                 </div>
@@ -547,9 +544,11 @@ function App() {
         <Container>
           <div className="text-center space-y-8">
             <div className="flex items-center justify-center gap-3">
-              <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center font-bold text-white shadow-lg text-2xl">
-                🥩
-              </div>
+              <img 
+                src="/logo-becerro-sin fondo-w.png" 
+                alt="El Becerro Premium" 
+                className="w-20 h-20 object-contain"
+              />
               <div className="text-left">
                 <span className="text-2xl font-display font-bold text-gradient block">
                   El Becerro Premium

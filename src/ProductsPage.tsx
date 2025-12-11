@@ -479,9 +479,11 @@ function ProductsPage() {
         <Container>
           <div className="text-center space-y-8">
             <div className="flex items-center justify-center gap-3">
-              <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center font-bold text-white shadow-lg text-2xl">
-                🥩
-              </div>
+              <img 
+                src="/logo-becerro-sin fondo-w.png" 
+                alt="El Becerro Premium" 
+                className="w-20 h-20 object-contain"
+              />
               <div className="text-left">
                 <span className="text-2xl font-display font-bold text-gradient block">
                   El Becerro Premium
