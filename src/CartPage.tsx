@@ -91,7 +91,7 @@ function CartPage() {
     message += `Método de Pago: ${formData.metodoPago}\n\n`;
     message += '¡Gracias por tu pedido! 🙌';
 
-    const whatsappUrl = `https://wa.me/+54 9 11 3291-7480?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/5491132917480?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
 
