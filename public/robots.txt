@@ -1,0 +1,14 @@
+# robots.txt para El Becerro Premium
+User-agent: *
+Allow: /
+Allow: /productos
+Allow: /carrito
+
+# Sitemap
+Sitemap: https://elbecerropremium.com/sitemap.xml
+
+# Optimización de rastreo
+Crawl-delay: 1
+
+# Bloquear recursos innecesarios para SEO
+Disallow: /assets/

@@ -16,6 +16,7 @@ import {
   ArrowRightIcon,
 } from './icons';
 import { useCart } from './hooks/useCart';
+import { useSEO } from './hooks/useSEO';
 import { Product } from './types';
 
 function App() {
@@ -23,6 +24,13 @@ function App() {
   const [showContactForm, setShowContactForm] = useState(false);
   const cart = useCart();
   const [hasAddedProduct, setHasAddedProduct] = useState(false);
+
+  useSEO({
+    title: 'El Becerro Premium - Carnicería en Ciudad Evita | Cortes Premium La Matanza',
+    description: 'Carnicería premium en Ciudad Evita, La Matanza. Los mejores cortes de carne: Tomahawk, Ojo de Bife, Entraña, Vacío. Entrega a domicilio. Calidad garantizada. WhatsApp: 11 3291-7480',
+    keywords: 'carnicería Ciudad Evita, carnicería La Matanza, carne premium, cortes de carne, asado argentino, parrilla, tomahawk, ojo de bife, entraña, vacío premium, bife de chorizo, entrega domicilio La Matanza, carnicería online Buenos Aires',
+    canonicalUrl: 'https://elbecerropremium.com/'
+  });
 
   const navItems = [
     { label: 'Inicio', href: '/' },
@@ -274,7 +282,7 @@ function App() {
                   <span className="text-white">El Becerro</span>{' '}
                   <span className="text-gradient">Premium</span>
                   <br />
-                  <span className="text-3xl md:text-5xl lg:text-6xl text-text-secondary">Carnicería de Excelencia</span>
+                  <span className="text-3xl md:text-5xl lg:text-6xl text-text-secondary">Carnicería de Excelencia en Ciudad Evita</span>
                 </h1>
               </div>
               
@@ -289,7 +297,7 @@ function App() {
             </div>
             
             <p className="text-2xl md:text-3xl text-text-secondary max-w-3xl mx-auto animate-fade-in leading-relaxed" style={{ animationDelay: '0.2s' }}>
-              La mejor selección de cortes premium y frescos para tu mesa.
+              La mejor selección de cortes premium y frescos para tu mesa en La Matanza y alrededores.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in" style={{ animationDelay: '0.4s' }}>

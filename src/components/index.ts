@@ -17,3 +17,4 @@ export { WhatsAppChatForm } from './WhatsAppChatForm';
 export { SmoothScroll } from './SmoothScroll';
 export { Tooltip } from './Tooltip';
 export { FloatingCartButton } from './FloatingCartButton';
+export { ProductSchema } from './ProductSchema';
