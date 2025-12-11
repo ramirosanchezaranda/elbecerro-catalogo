@@ -42,6 +42,7 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
     const currentIndex = steps.indexOf(currentStep);
     
     if (currentIndex < steps.length - 1) {
+      // Hay más pasos, continuar al siguiente
       const nextStep = steps[currentIndex + 1];
       setCurrentStep(nextStep);
       
@@ -51,19 +52,28 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
         setChatHistory(prev => [...prev, { type: 'bot', text: nextQuestion }]);
       }, 500);
     } else {
-      // Formulario completado, redirigir a WhatsApp
-      const message = `Hola! Soy ${formData.name}\n- Consulta: ${formData.message}`;
-      const cleanPhone = phoneNumber.replace(/\D/g, '');
-      const whatsappUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
-      window.open(whatsappUrl, '_blank');
-      onClose();
-      
-      // Reset form
-      setFormData({ name: '', message: '' });
-      setCurrentStep('name');
-      setChatHistory([
-        { type: 'bot', text: '¡Hola! 👋 Bienvenido a El Becerro Premium. Me gustaría conocerte mejor para ayudarte. ¿Cuál es tu nombre?' }
-      ]);
+      // Último paso completado - Redirigir a WhatsApp
+      setTimeout(() => {
+        const message = `Hola! Soy ${formData.name}\n\nConsulta: ${formData.message}`;
+        const cleanPhone = phoneNumber.replace(/\D/g, '');
+        const whatsappUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+        
+        console.log('Redirecting to WhatsApp...'); // Debug
+        console.log('Phone:', cleanPhone); // Debug
+        console.log('URL:', whatsappUrl); // Debug
+        
+        window.open(whatsappUrl, '_blank');
+        
+        // Reset form después de abrir WhatsApp
+        setTimeout(() => {
+          setFormData({ name: '', message: '' });
+          setCurrentStep('name');
+          setChatHistory([
+            { type: 'bot', text: '¡Hola! 👋 Bienvenido a El Becerro Premium. Me gustaría conocerte mejor para ayudarte. ¿Cuál es tu nombre?' }
+          ]);
+          onClose();
+        }, 300);
+      }, 500);
     }
   };
 
