@@ -30,7 +30,7 @@ function CartPage() {
   const handleWhatsApp = () => {
     const message = cart.getWhatsAppMessage();
     if (message) {
-      const whatsappUrl = `https://wa.me/+5491112345678?text=${message}`;
+      const whatsappUrl = `https://wa.me/+5491132917480?text=${message}`;
       window.open(whatsappUrl, '_blank');
     }
   };
@@ -262,7 +262,7 @@ function CartPage() {
       {/* WhatsApp Button */}
       <WhatsAppButton 
         cart={cart} 
-        phoneNumber="+5491112345678"
+        phoneNumber="+5491132917480"
         mode="contact"
       />
     </div>

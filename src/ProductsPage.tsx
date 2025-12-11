@@ -6,7 +6,6 @@ import {
   Card,
   Container,
   Input,
-  Badge,
   Select,
   ProductDetailModal,
   WhatsAppButton,
@@ -29,7 +28,7 @@ const allProducts: Product[] = [
     name: 'Tomahawk',
     description: 'Corte de ternera de res de consumo especial. Impresionante corte con hueso largo, perfecto para ocasiones especiales.',
     price: 15500,
-    category: 'Exclusivo',
+    category: 'Tomahawk',
     image: 'https://images.unsplash.com/photo-1558030006-450675393462?w=800',
     weight: '1.2-1.5kg',
     origin: 'Ternera Argentina',
@@ -45,7 +44,7 @@ const allProducts: Product[] = [
     name: 'Chuletón de Ojo de Bife',
     description: 'Corte premium con hueso, jugoso y sabroso. El clásico de las parrillas argentinas.',
     price: 12800,
-    category: 'Premium',
+    category: 'Ojo de Bife',
     image: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800',
     weight: '800g-1kg',
     origin: 'Res Argentina',
@@ -61,7 +60,7 @@ const allProducts: Product[] = [
     name: 'Ojo de Bife Porción',
     description: 'Porción individual del mejor ojo de bife, tierno y jugoso para una experiencia perfecta.',
     price: 11200,
-    category: 'Premium',
+    category: 'Ojo de Bife',
     image: 'https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=800',
     weight: '300-350g',
     origin: 'Res Argentina',
@@ -77,7 +76,7 @@ const allProducts: Product[] = [
     name: 'Corazón de Vacío Premium',
     description: 'Corazón de vacío de ternera premium, el corte más jugoso y sabroso de la res.',
     price: 9800,
-    category: 'Premium',
+    category: 'Parrilla',
     image: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800',
     weight: '600-800g',
     origin: 'Ternera Argentina',
@@ -93,7 +92,7 @@ const allProducts: Product[] = [
     name: 'Entraña',
     description: 'La favorita para el asado argentino. Entraña tierna y sabrosa, corte tradicional de excelencia.',
     price: 8500,
-    category: 'Clásico',
+    category: 'Entraña',
     image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
     weight: '400-500g',
     origin: 'Res Argentina',
@@ -109,8 +108,8 @@ const allProducts: Product[] = [
     name: 'Lomo Desgrasado al Detalle',
     description: 'Lomo premium completamente desgrasado, cortado al detalle según tu preferencia.',
     price: 14200,
-    category: 'Premium',
-    image: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800',
+    category: 'Lomo',
+    image: 'https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=800',
     weight: 'Al detalle',
     origin: 'Res Premium',
     features: [
@@ -125,8 +124,8 @@ const allProducts: Product[] = [
     name: 'Bife de Chorizo Porción',
     description: 'Porción individual de bife de chorizo, el equilibrio perfecto entre sabor y terneza.',
     price: 10500,
-    category: 'Clásico',
-    image: 'https://images.unsplash.com/photo-1558030006-450675393462?w=800',
+    category: 'Bife de Chorizo',
+    image: 'https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=800',
     weight: '300-400g',
     origin: 'Res Argentina',
     features: [
@@ -141,7 +140,7 @@ const allProducts: Product[] = [
     name: 'Asado Ventana del Medio',
     description: 'Corte especial de asado, la parte más tierna y sabrosa del costillar.',
     price: 7200,
-    category: 'Especial',
+    category: 'Asado',
     image: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800',
     weight: '600-800g',
     origin: 'Res Argentina',
@@ -157,7 +156,7 @@ const allProducts: Product[] = [
     name: 'Hamburguesas de Asado Deshuesado',
     description: 'Hamburguesas artesanales elaboradas con asado deshuesado, jugosas y llenas de sabor.',
     price: 5800,
-    category: 'Artesanal',
+    category: 'Hamburguesas',
     image: 'https://images.unsplash.com/photo-1550317138-10000687a72b?w=800',
     weight: '4 unidades de 150g',
     origin: 'Elaboración Propia',
@@ -173,7 +172,7 @@ const allProducts: Product[] = [
     name: 'Milanesas Premium de Bife de Chorizo',
     description: 'Elaboradas con bife de chorizo, pan rallado seleccionado y Panko, ajo, perejil y huevo de campo.',
     price: 8900,
-    category: 'Artesanal',
+    category: 'Milanesas',
     image: 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
     weight: '4 unidades',
     origin: 'Elaboración Propia',
@@ -189,7 +188,7 @@ const allProducts: Product[] = [
     name: 'Milanesa de Pechuga',
     description: 'Pechugas tiernas empanadas con pan rallado seleccionado, Panko, ajo, perejil y huevo de campo.',
     price: 6500,
-    category: 'Artesanal',
+    category: 'Milanesas',
     image: 'https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800',
     weight: '4 unidades',
     origin: 'Elaboración Propia',
@@ -205,8 +204,8 @@ const allProducts: Product[] = [
     name: 'Churrasco de los Dibujitos',
     description: 'Corte de autor en carne de ternera, especialmente diseñado para los más chicos de la casa.',
     price: 7800,
-    category: 'Autor',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    category: 'Churrasco',
+    image: 'https://images.unsplash.com/photo-1551782450-17144efb9c50?w=800',
     weight: '200-250g',
     origin: 'Ternera Argentina',
     features: [
@@ -221,8 +220,8 @@ const allProducts: Product[] = [
     name: 'Rack de Bife Especial',
     description: 'Presentación espectacular de costillar de bife, corte especial para compartir.',
     price: 13500,
-    category: 'Especial',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    category: 'Rack',
+    image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
     weight: '1-1.2kg',
     origin: 'Res Argentina',
     features: [
@@ -234,7 +233,7 @@ const allProducts: Product[] = [
   },
 ];
 
-const categories = ['Todos', 'Premium', 'Exclusivo', 'Clásico', 'Especial', 'Artesanal', 'Autor'];
+const categories = ['Todos', 'Tomahawk', 'Rack', 'Ojo de Bife', 'Bife de Chorizo', 'Churrasco', 'Entraña', 'Lomo', 'Asado', 'Hamburguesas', 'Milanesas'];
 
 const sortOptions: SelectOption[] = [
   { value: 'default', label: 'Destacados' },
@@ -423,13 +422,6 @@ function ProductsPage() {
                       alt={product.name}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
-                    <Badge
-                      variant="primary"
-                      size="sm"
-                      className="absolute top-4 left-4"
-                    >
-                      {product.category}
-                    </Badge>
                   </div>
                   <div className="p-5 space-y-3">
                     <div className="flex items-start justify-between gap-2">
@@ -514,7 +506,7 @@ function ProductsPage() {
       {/* Floating Components */}
       <WhatsAppButton 
         cart={cart} 
-        phoneNumber="+5491112345678"
+        phoneNumber="+5491132917480"
         mode="contact"
       />
 

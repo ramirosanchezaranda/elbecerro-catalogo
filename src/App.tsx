@@ -6,7 +6,6 @@ import {
   Card, 
   Container, 
   Input, 
-  Badge,
   WhatsAppButton,
   ProductDetailModal,
   WhatsAppChatForm
@@ -36,7 +35,7 @@ function App() {
       name: 'Tomahawk',
       description: 'Corte de ternera de res de consumo especial. Impresionante corte con hueso largo, perfecto para ocasiones especiales.',
       price: 15500,
-      category: 'Exclusivo',
+      category: 'Especiales',
       image: 'https://images.unsplash.com/photo-1558030006-450675393462?w=800',
       weight: '1.2-1.5kg',
       origin: 'Ternera Argentina',
@@ -52,7 +51,7 @@ function App() {
       name: 'Chuletón de Ojo de Bife',
       description: 'Corte premium con hueso, jugoso y sabroso. El clásico de las parrillas argentinas.',
       price: 12800,
-      category: 'Premium',
+      category: 'Parrilla',
       image: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800',
       weight: '800g-1kg',
       origin: 'Res Argentina',
@@ -68,7 +67,7 @@ function App() {
       name: 'Ojo de Bife Porción',
       description: 'Porción individual del mejor ojo de bife, tierno y jugoso para una experiencia perfecta.',
       price: 11200,
-      category: 'Premium',
+      category: 'Parrilla',
       image: 'https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=800',
       weight: '300-350g',
       origin: 'Res Argentina',
@@ -84,7 +83,7 @@ function App() {
       name: 'Corazón de Vacío Premium',
       description: 'Corazón de vacío de ternera premium, el corte más jugoso y sabroso de la res.',
       price: 9800,
-      category: 'Premium',
+      category: 'Parrilla',
       image: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800',
       weight: '600-800g',
       origin: 'Ternera Argentina',
@@ -132,7 +131,7 @@ function App() {
       name: 'Bife de Chorizo Porción',
       description: 'Porción individual de bife de chorizo, el equilibrio perfecto entre sabor y terneza.',
       price: 10500,
-      category: 'Clásico',
+      category: 'Parrilla',
       image: 'https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=800',
       weight: '300-400g',
       origin: 'Res Argentina',
@@ -148,7 +147,7 @@ function App() {
       name: 'Asado Ventana del Medio',
       description: 'Corte especial de asado, la parte más tierna y sabrosa del costillar.',
       price: 7200,
-      category: 'Especial',
+      category: 'Asado',
       image: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800',
       weight: '600-800g',
       origin: 'Res Argentina',
@@ -164,7 +163,7 @@ function App() {
       name: 'Hamburguesas de Asado Deshuesado',
       description: 'Hamburguesas artesanales elaboradas con asado deshuesado, jugosas y llenas de sabor.',
       price: 5800,
-      category: 'Artesanal',
+      category: 'Elaborados',
       image: 'https://images.unsplash.com/photo-1550317138-10000687a72b?w=800',
       weight: '4 unidades de 150g',
       origin: 'Elaboración Propia',
@@ -180,7 +179,7 @@ function App() {
       name: 'Milanesas Premium de Bife de Chorizo',
       description: 'Elaboradas con bife de chorizo, pan rallado seleccionado y Panko, ajo, perejil y huevo de campo.',
       price: 8900,
-      category: 'Artesanal',
+      category: 'Elaborados',
       image: 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
       weight: '4 unidades',
       origin: 'Elaboración Propia',
@@ -196,7 +195,7 @@ function App() {
       name: 'Milanesa de Pechuga',
       description: 'Pechugas tiernas empanadas con pan rallado seleccionado, Panko, ajo, perejil y huevo de campo.',
       price: 6500,
-      category: 'Artesanal',
+      category: 'Elaborados',
       image: 'https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800',
       weight: '4 unidades',
       origin: 'Elaboración Propia',
@@ -212,7 +211,7 @@ function App() {
       name: 'Churrasco de los Dibujitos',
       description: 'Corte de autor en carne de ternera, especialmente diseñado para los más chicos de la casa.',
       price: 7800,
-      category: 'Autor',
+      category: 'Parrilla',
       image: 'https://images.unsplash.com/photo-1551782450-17144efb9c50?w=800',
       weight: '200-250g',
       origin: 'Ternera Argentina',
@@ -228,7 +227,7 @@ function App() {
       name: 'Rack de Bife Especial',
       description: 'Presentación espectacular de costillar de bife, corte especial para compartir.',
       price: 13500,
-      category: 'Especial',
+      category: 'Especiales',
       image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
       weight: '1-1.2kg',
       origin: 'Res Argentina',
@@ -304,7 +303,7 @@ function App() {
             </div>
             
             <p className="text-2xl md:text-3xl text-text-secondary max-w-3xl mx-auto animate-fade-in leading-relaxed" style={{ animationDelay: '0.2s' }}>
-              La mejor selección de cortes premium, madurados y frescos para tu mesa.
+              La mejor selección de cortes premium y frescos para tu mesa.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in" style={{ animationDelay: '0.4s' }}>
@@ -400,12 +399,6 @@ function App() {
                     <h3 className="text-xl font-semibold text-text">
                       {product.name}
                     </h3>
-                  </div>
-                  
-                  <div className="flex items-center gap-2">
-                    <Badge variant="primary" size="sm">
-                      {product.category}
-                    </Badge>
                   </div>
                   
                   <div className="flex items-center justify-between pt-4 border-t border-white/10">
@@ -580,7 +573,7 @@ function App() {
       <WhatsAppChatForm
         isOpen={showContactForm}
         onClose={() => setShowContactForm(false)}
-        phoneNumber="+5491112345678"
+        phoneNumber="+5491132917480"
       />
       
       <ProductDetailModal

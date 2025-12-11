@@ -147,7 +147,7 @@ export function Cart({ cart, isOpen, onClose }: CartProps) {
               onClick={() => {
                 const message = cart.getWhatsAppMessage();
                 if (message) {
-                  const whatsappUrl = `https://wa.me/+5491112345678?text=${message}`;
+                  const whatsappUrl = `https://wa.me/+5491132917480?text=${message}`;
                   window.open(whatsappUrl, '_blank');
                   onClose();
                 }

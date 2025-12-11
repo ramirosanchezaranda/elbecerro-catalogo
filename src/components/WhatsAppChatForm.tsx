@@ -78,7 +78,7 @@ export function WhatsAppChatForm({ isOpen, onClose, phoneNumber }: WhatsAppChatF
   const getPlaceholder = () => {
     switch (currentStep) {
       case 'name': return 'Tu nombre completo...';
-      case 'phone': return '+54 9 11 1234-5678';
+      case 'phone': return '+54 9 11 3291-7480';
       case 'email': return 'tucorreo@ejemplo.com';
       case 'message': return 'Escribe tu consulta aquí...';
     }
