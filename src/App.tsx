@@ -330,8 +330,8 @@ function App() {
                 description: 'Selección exclusiva de los mejores cortes, madurados con precisión para máxima suavidad y sabor'
               },
               {
-                title: 'Frescura Garantizada',
-                description: 'Productos frescos diarios con cadena de frío controlada y estándares de calidad certificados'
+                title: 'Conservación y Maduración',
+                description: 'Sistema de conservación controlada que preserva el sabor, la textura y la calidad del corte, favoreciendo una maduración natural para una carne más tierna y confiable.'
               },
               {
                 title: 'Asesoría Experta',
