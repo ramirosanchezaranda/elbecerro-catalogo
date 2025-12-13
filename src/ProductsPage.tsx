@@ -25,9 +25,9 @@ const allProducts: Product[] = [
     id: '1',
     name: 'Tomahawk',
     description: 'Corte de ternera de res de consumo especial. Impresionante corte con hueso largo, perfecto para ocasiones especiales.',
-    price: 15500,
+    price: 35000,
     category: 'Tomahawk',
-    image: 'https://images.unsplash.com/photo-1558030006-450675393462?w=800',
+    image: '/Tomahawk.jpg',
     weight: '1.2-1.5kg',
     origin: 'Ternera Argentina',
     features: [
@@ -39,43 +39,43 @@ const allProducts: Product[] = [
   },
   {
     id: '2',
-    name: 'Chuletón de Ojo de Bife',
-    description: 'Corte premium con hueso, jugoso y sabroso. El clásico de las parrillas argentinas.',
-    price: 12800,
-    category: 'Ojo de Bife',
-    image: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800',
-    weight: '800g-1kg',
+    name: 'Rack Ojo de Bife',
+    description: 'Presentación espectacular de costillar de ojo de bife, corte especial para compartir.',
+    price: 35000,
+    category: 'Rack',
+    image: '/Rack-Ojo.jpg',
+    weight: '1-1.2kg',
     origin: 'Res Argentina',
     features: [
-      'Con hueso',
-      'Marmoleo natural',
-      'Corte grueso',
-      'Ideal a la parrilla'
+      'Presentación premium',
+      'Ideal para compartir',
+      'Corte con costillas',
+      'Efecto visual impactante'
     ]
   },
   {
     id: '3',
-    name: 'Ojo de Bife Porción',
-    description: 'Porción individual del mejor ojo de bife, tierno y jugoso para una experiencia perfecta.',
-    price: 11200,
+    name: 'Ojo de Bife',
+    description: 'Corte premium, jugoso y sabroso. El clásico de las parrillas argentinas.',
+    price: 35000,
     category: 'Ojo de Bife',
-    image: 'https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=800',
-    weight: '300-350g',
+    image: '/ojodebife.jpg',
+    weight: 'Por kg',
     origin: 'Res Argentina',
     features: [
-      'Porción individual',
-      'Corte tierno',
-      'Sin hueso',
-      'Cocción pareja'
+      'Marmoleo natural',
+      'Corte grueso',
+      'Ideal a la parrilla',
+      'Máximo sabor'
     ]
   },
   {
     id: '4',
     name: 'Corazón de Vacío Premium',
     description: 'Corazón de vacío de ternera premium, el corte más jugoso y sabroso de la res.',
-    price: 9800,
+    price: 26000,
     category: 'Parrilla',
-    image: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800',
+    image: '/corazon-de-vacío.jpg',
     weight: '600-800g',
     origin: 'Ternera Argentina',
     features: [
@@ -87,27 +87,11 @@ const allProducts: Product[] = [
   },
   {
     id: '5',
-    name: 'Entraña',
-    description: 'La favorita para el asado argentino. Entraña tierna y sabrosa, corte tradicional de excelencia.',
-    price: 8500,
-    category: 'Entraña',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
-    weight: '400-500g',
-    origin: 'Res Argentina',
-    features: [
-      'Corte tradicional',
-      'Muy sabrosa',
-      'Cocción rápida',
-      'Ideal a la parrilla'
-    ]
-  },
-  {
-    id: '6',
     name: 'Lomo Desgrasado al Detalle',
     description: 'Lomo premium completamente desgrasado, cortado al detalle según tu preferencia.',
-    price: 14200,
+    price: 28000,
     category: 'Lomo',
-    image: 'https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=800',
+    image: '/Lomo.jpg',
     weight: 'Al detalle',
     origin: 'Res Premium',
     features: [
@@ -118,60 +102,12 @@ const allProducts: Product[] = [
     ]
   },
   {
-    id: '7',
-    name: 'Bife de Chorizo Porción',
-    description: 'Porción individual de bife de chorizo, el equilibrio perfecto entre sabor y terneza.',
-    price: 10500,
-    category: 'Bife de Chorizo',
-    image: 'https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=800',
-    weight: '300-400g',
-    origin: 'Res Argentina',
-    features: [
-      'Porción individual',
-      'Marmoleo equilibrado',
-      'Sabor característico',
-      'Versátil'
-    ]
-  },
-  {
-    id: '8',
-    name: 'Asado Ventana del Medio',
-    description: 'Corte especial de asado, la parte más tierna y sabrosa del costillar.',
-    price: 7200,
-    category: 'Asado',
-    image: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800',
-    weight: '600-800g',
-    origin: 'Res Argentina',
-    features: [
-      'Zona premium del costillar',
-      'Extra tierno',
-      'Con hueso',
-      'Tradición argentina'
-    ]
-  },
-  {
-    id: '9',
-    name: 'Hamburguesas de Asado Deshuesado',
-    description: 'Hamburguesas artesanales elaboradas con asado deshuesado, jugosas y llenas de sabor.',
-    price: 5800,
-    category: 'Hamburguesas',
-    image: 'https://images.unsplash.com/photo-1550317138-10000687a72b?w=800',
-    weight: '4 unidades de 150g',
-    origin: 'Elaboración Propia',
-    features: [
-      'Asado deshuesado 100%',
-      'Sin aditivos',
-      'Jugosas',
-      'Listas para la parrilla'
-    ]
-  },
-  {
-    id: '10',
-    name: 'Milanesas Premium de Bife de Chorizo',
-    description: 'Elaboradas con bife de chorizo, pan rallado seleccionado y Panko, ajo, perejil y huevo de campo.',
-    price: 8900,
+    id: '6',
+    name: 'Milanesa Bife de Chorizo',
+    description: 'Milanesas elaboradas con bife de chorizo, pan rallado seleccionado y Panko, ajo, perejil y huevo de campo.',
+    price: 28000,
     category: 'Milanesas',
-    image: 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
+    image: '/mila-bifechorizo.jpg',
     weight: '4 unidades',
     origin: 'Elaboración Propia',
     features: [
@@ -182,56 +118,72 @@ const allProducts: Product[] = [
     ]
   },
   {
-    id: '11',
-    name: 'Milanesa de Pechuga',
-    description: 'Pechugas tiernas empanadas con pan rallado seleccionado, Panko, ajo, perejil y huevo de campo.',
-    price: 6500,
-    category: 'Milanesas',
-    image: 'https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800',
+    id: '7',
+    name: 'Asado Ventana del Medio',
+    description: 'Corte especial de asado, la parte más tierna y sabrosa del costillar.',
+    price: 23000,
+    category: 'Asado',
+    image: '/Asado-del-medio.jpg',
+    weight: '600-800g',
+    origin: 'Res Argentina',
+    features: [
+      'Zona premium del costillar',
+      'Extra tierno',
+      'Con hueso',
+      'Tradición argentina'
+    ]
+  },
+  {
+    id: '8',
+    name: 'Picada de Asado',
+    description: 'Asado picado de primera calidad, ideal para rellenos, empanadas o para preparar tus recetas favoritas.',
+    price: 22000,
+    category: 'Asado',
+    image: '/picadadeasado.jpg',
+    weight: 'Por kg',
+    origin: 'Res Argentina',
+    features: [
+      'Carne de primera',
+      'Picado fresco',
+      'Versátil',
+      'Ideal para cocinar'
+    ]
+  },
+  {
+    id: '9',
+    name: 'Hamburguesa de Asado',
+    description: 'Hamburguesas artesanales elaboradas con asado de primera, jugosas y llenas de sabor.',
+    price: 22000,
+    category: 'Hamburguesas',
+    image: '/hamburguesadeasado.jpg',
     weight: '4 unidades',
     origin: 'Elaboración Propia',
     features: [
-      'Pechuga de pollo',
-      'Pan rallado + Panko',
-      'Ajo, perejil y huevo de campo',
-      'Tiernas y jugosas'
+      'Asado 100%',
+      'Sin aditivos',
+      'Jugosas',
+      'Listas para la parrilla'
     ]
   },
   {
-    id: '12',
-    name: 'Churrasco de los Dibujitos',
-    description: 'Corte de autor en carne de ternera, especialmente diseñado para los más chicos de la casa.',
-    price: 7800,
-    category: 'Churrasco',
-    image: 'https://images.unsplash.com/photo-1551782450-17144efb9c50?w=800',
-    weight: '200-250g',
-    origin: 'Ternera Argentina',
-    features: [
-      'Corte de autor',
-      'Ternera tierna',
-      'Ideal para niños',
-      'Fácil de masticar'
-    ]
-  },
-  {
-    id: '13',
-    name: 'Rack de Bife Especial',
-    description: 'Presentación espectacular de costillar de bife, corte especial para compartir.',
-    price: 13500,
-    category: 'Rack',
-    image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
-    weight: '1-1.2kg',
+    id: '10',
+    name: 'Bife Parrillero',
+    description: 'Bife ideal para la parrilla, tierno y jugoso. Perfecto para un asado tradicional.',
+    price: 14000,
+    category: 'Parrilla',
+    image: '/bife-parrillero.jpg',
+    weight: 'Por kg',
     origin: 'Res Argentina',
     features: [
-      'Presentación premium',
-      'Ideal para compartir',
-      'Corte con costillas',
-      'Efecto visual impactante'
+      'Corte tierno',
+      'Ideal a la parrilla',
+      'Sabor característico',
+      'Versátil'
     ]
   },
 ];
 
-const categories = ['Todos', 'Tomahawk', 'Rack', 'Ojo de Bife', 'Bife de Chorizo', 'Churrasco', 'Entraña', 'Lomo', 'Asado', 'Hamburguesas', 'Milanesas'];
+const categories = ['Todos', 'Tomahawk', 'Rack', 'Ojo de Bife', 'Lomo', 'Asado', 'Parrilla', 'Hamburguesas', 'Milanesas'];
 
 const sortOptions: SelectOption[] = [
   { value: 'default', label: 'Destacados' },
@@ -355,13 +307,22 @@ function ProductsPage() {
             </div>
 
             {/* Sort */}
-            <div className="w-full lg:w-auto lg:min-w-[250px]">
-              <Select
-                options={sortOptions}
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-                label="Ordenar por"
-              />
+            <div className="w-full lg:w-auto lg:min-w-[300px]">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="font-semibold text-text">Ordenar por</span>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                {sortOptions.map((option) => (
+                  <Button
+                    key={option.value}
+                    variant={sortBy === option.value ? 'primary' : 'outline'}
+                    size="sm"
+                    onClick={() => setSortBy(option.value)}
+                  >
+                    {option.label}
+                  </Button>
+                ))}
+              </div>
             </div>
           </div>
 

@@ -15,6 +15,7 @@ interface ProductDetailModalProps {
 export function ProductDetailModal({ product, isOpen, onClose, cart, onProductAdded }: ProductDetailModalProps) {
   const [quantity, setQuantity] = useState(1);
   const [showSuccess, setShowSuccess] = useState(false);
+  const [showImageModal, setShowImageModal] = useState(false);
 
   if (!isOpen || !product) return null;
 
@@ -67,7 +68,8 @@ export function ProductDetailModal({ product, isOpen, onClose, cart, onProductAd
               <img
                 src={product.image}
                 alt={product.name}
-                className="w-full h-[400px] object-cover rounded-xl"
+                className="w-full h-[400px] object-cover rounded-xl cursor-pointer hover:opacity-90 transition-opacity"
+                onClick={() => setShowImageModal(true)}
               />
               {product.category && (
                 <Badge variant="primary" className="absolute top-4 left-4">
@@ -182,6 +184,33 @@ export function ProductDetailModal({ product, isOpen, onClose, cart, onProductAd
           </div>
         </div>
       </div>
+
+      {/* Image Modal */}
+      {showImageModal && (
+        <>
+          <div
+            className="fixed inset-0 bg-black/90 backdrop-blur-sm z-[60] animate-fade-in"
+            onClick={() => setShowImageModal(false)}
+          />
+          <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 pointer-events-none">
+            <div className="relative pointer-events-auto max-w-7xl max-h-[95vh] w-full h-full flex items-center justify-center">
+              <button
+                onClick={() => setShowImageModal(false)}
+                className="absolute top-4 right-4 bg-white/90 hover:bg-white text-neutral-700 hover:text-neutral-900 p-3 rounded-full shadow-lg transition-all z-10"
+                aria-label="Cerrar imagen"
+              >
+                <X className="w-6 h-6" />
+              </button>
+              <img
+                src={product.image}
+                alt={product.name}
+                className="max-w-full max-h-full object-contain rounded-lg shadow-2xl animate-scale-in"
+                onClick={(e) => e.stopPropagation()}
+              />
+            </div>
+          </div>
+        </>
+      )}
     </>
   );
 }

@@ -72,8 +72,8 @@ export const NavBar: React.FC<NavBarProps> = ({
               )}
             </div>
             
-            {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center space-x-1">
+            {/* Desktop Navigation - moved to the right */}
+            <div className="hidden md:flex items-center space-x-1 ml-auto mr-4">
               {items.map((item, index) => (
                 <Link
                   key={index}
