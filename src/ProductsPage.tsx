@@ -201,7 +201,7 @@ function ProductsPage() {
   useSEO({
     title: 'Productos - El Becerro Premium | Catálogo Completo de Cortes Premium Ciudad Evita',
     description: 'Catálogo completo de carnes premium en Ciudad Evita. Tomahawk, Ojo de Bife, Entraña, Vacío, Bife de Chorizo, Milanesas, Hamburguesas artesanales. Precios actualizados. Pedidos online.',
-    keywords: 'catálogo carnes premium, precios carne Ciudad Evita, comprar carne online La Matanza, tomahawk precio, ojo de bife, entraña, vacío premium, milanesas artesanales, hamburguesas de asado',
+    keywords: 'catálogo carnes premium, precios carne Ciudad Evita, comprar carne online alrededores, tomahawk precio, ojo de bife, entraña, vacío premium, milanesas artesanales, hamburguesas de asado',
     canonicalUrl: 'https://elbecerropremium.com/productos'
   });
 

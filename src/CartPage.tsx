@@ -46,8 +46,8 @@ function CartPage() {
 
   useSEO({
     title: 'Carrito de Compras - El Becerro Premium | Finalizar Pedido Ciudad Evita',
-    description: 'Finalizá tu pedido de carnes premium. Entrega a domicilio en Ciudad Evita y La Matanza. Pago en efectivo, transferencia o Mercado Pago. WhatsApp: 11 3291-7480',
-    keywords: 'pedido online carnes, entrega domicilio La Matanza, carrito compras carnicería, envío carnes Ciudad Evita',
+    description: 'Finalizá tu pedido de carnes premium. Entrega a domicilio en Ciudad Evita y alrededores. Pago en efectivo, transferencia o Mercado Pago. WhatsApp: 11 3291-7480',
+    keywords: 'pedido online carnes, entrega domicilio alrededores, carrito compras carnicería, envío carnes Ciudad Evita',
     canonicalUrl: 'https://elbecerropremium.com/carrito'
   });
 

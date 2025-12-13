@@ -24,9 +24,9 @@ function App() {
   const cart = useCart();
 
   useSEO({
-    title: 'El Becerro Premium - Carnicería en Ciudad Evita | Cortes Premium La Matanza',
-    description: 'Carnicería premium en Ciudad Evita, La Matanza. Los mejores cortes de carne: Tomahawk, Ojo de Bife, Entraña, Vacío. Entrega a domicilio. Calidad garantizada. WhatsApp: 11 3291-7480',
-    keywords: 'carnicería Ciudad Evita, carnicería La Matanza, carne premium, cortes de carne, asado argentino, parrilla, tomahawk, ojo de bife, entraña, vacío premium, bife de chorizo, entrega domicilio La Matanza, carnicería online Buenos Aires',
+    title: 'El Becerro Premium - Carnicería en Ciudad Evita | Cortes Premium',
+    description: 'Carnicería premium en Ciudad Evita y alrededores. Los mejores cortes de carne: Tomahawk, Ojo de Bife, Entraña, Vacío. Entrega a domicilio. Calidad garantizada. WhatsApp: 11 3291-7480',
+    keywords: 'carnicería Ciudad Evita, carnicería alrededores, carne premium, cortes de carne, asado argentino, parrilla, tomahawk, ojo de bife, entraña, vacío premium, bife de chorizo, entrega domicilio, carnicería online Buenos Aires',
     canonicalUrl: 'https://elbecerropremium.com/'
   });
 
@@ -247,7 +247,7 @@ function App() {
             </div>
             
             <p className="text-2xl md:text-3xl text-text-secondary max-w-3xl mx-auto animate-fade-in leading-relaxed" style={{ animationDelay: '0.2s' }}>
-              La mejor selección de cortes premium y frescos para tu mesa en La Matanza y alrededores.
+              La mejor selección de cortes premium y frescos para tu mesa en Ciudad Evita y alrededores.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in" style={{ animationDelay: '0.4s' }}>
