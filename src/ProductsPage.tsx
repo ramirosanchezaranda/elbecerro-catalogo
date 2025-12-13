@@ -5,7 +5,6 @@ import {
   Card,
   Container,
   Input,
-  Select,
   ProductDetailModal,
   WhatsAppButton,
   FloatingCartButton,
