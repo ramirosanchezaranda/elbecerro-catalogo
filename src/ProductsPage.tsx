@@ -429,17 +429,26 @@ function ProductsPage() {
             <p className="text-lg text-text-secondary">
               © 2025 El Becerro Premium. Todos los derechos reservados.
             </p>
-            <div className="flex justify-center gap-8 text-lg">
-              <a href="#" className="text-text-secondary hover:text-accent transition-colors">
-                Términos
+            <p className="text-sm text-text-tertiary">
+              Creado por{' '}
+              <a 
+                href="https://etercore.com" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-accent hover:text-primary transition-colors font-medium"
+              >
+                eterCore
               </a>
-              <a href="#" className="text-text-secondary hover:text-accent transition-colors">
-                Privacidad
+              {' '}y{' '}
+              <a 
+                href="https://portafolio-rfosa.vercel.app/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-accent hover:text-primary transition-colors font-medium"
+              >
+                Ramiro Sánchez Aranda
               </a>
-              <a href="#" className="text-text-secondary hover:text-accent transition-colors">
-                Contacto
-              </a>
-            </div>
+            </p>
           </div>
         </Container>
       </footer>
