@@ -150,15 +150,15 @@ const allProducts: Product[] = [
   },
   {
     id: '9',
-    name: 'Hamburguesa de Asado',
-    description: 'Hamburguesas artesanales elaboradas con asado de primera, jugosas y llenas de sabor.',
+    name: 'Hamburguesas Gourmet',
+    description: 'Hamburguesas especiales elaboradas con carne seleccionada de primera calidad, jugosas y llenas de sabor.',
     price: 22000,
     category: 'Hamburguesas',
     image: '/hamburguesadeasado.jpg',
     weight: '4 unidades',
     origin: 'Elaboración Propia',
     features: [
-      'Asado 100%',
+      'Carne seleccionada 100%',
       'Sin aditivos',
       'Jugosas',
       'Listas para la parrilla'

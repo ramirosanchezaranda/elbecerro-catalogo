@@ -167,15 +167,15 @@ function App() {
     },
     {
       id: '9',
-      name: 'Hamburguesa de Asado',
-      description: 'Hamburguesas artesanales elaboradas con asado de primera, jugosas y llenas de sabor.',
+      name: 'Hamburguesas Gourmet',
+      description: 'Hamburguesas especiales elaboradas con carne seleccionada de primera calidad, jugosas y llenas de sabor.',
       price: 22000,
       category: 'Elaborados',
       image: '/hamburguesadeasado.jpg',
       weight: '4 unidades',
       origin: 'Elaboración Propia',
       features: [
-        'Asado 100%',
+        'Carne seleccionada 100%',
         'Sin aditivos',
         'Jugosas',
         'Listas para la parrilla'
@@ -250,7 +250,15 @@ function App() {
               La mejor selección de cortes premium y frescos para tu mesa en Ciudad Evita y alrededores.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 max-w-2xl mx-auto animate-fade-in border border-white/20" style={{ animationDelay: '0.3s' }}>
+              <p className="text-lg md:text-xl text-white font-medium text-center">
+                📦 Realizá tu pedido con 1 día de anticipación, de lunes a viernes
+                <br />
+                <span className="text-accent">Envío sin cargo</span> en compras desde <span className="text-accent font-bold">$80.000</span>
+              </p>
+            </div>
+            
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in" style={{ animationDelay: '0.5s' }}>
               <Link to="/productos">
                 <Button variant="primary" size="lg" rightIcon={<ArrowRightIcon size={20} />}>
                   Ver Catálogo
