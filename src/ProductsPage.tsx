@@ -432,7 +432,7 @@ function ProductsPage() {
             <p className="text-sm text-text-tertiary">
               Creado por{' '}
               <a 
-                href="https://etercore.com" 
+                href="https://etercore.vercel.app" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-accent hover:text-primary transition-colors font-medium"
@@ -441,7 +441,7 @@ function ProductsPage() {
               </a>
               {' '}y{' '}
               <a 
-                href="https://portafolio-rfosa.vercel.app/" 
+                href="https://rasadesign.studio" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-accent hover:text-primary transition-colors font-medium"
