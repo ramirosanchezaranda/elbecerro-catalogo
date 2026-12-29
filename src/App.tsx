@@ -454,7 +454,7 @@ function App() {
       <section className="min-h-screen flex items-center justify-center py-24 px-4">
         <Container maxWidth="lg">
           <Card variant="elevated" className="overflow-hidden">
-            <div className="relative p-16 md:p-20 text-center space-y-10">
+            <div className="relative px-6 py-12 sm:p-16 md:p-20 text-center space-y-10">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-accent/20 backdrop-blur-xl" />
               <div className="relative z-10">
                 <h2 className="text-4xl md:text-6xl font-display font-bold text-gradient mb-6">
